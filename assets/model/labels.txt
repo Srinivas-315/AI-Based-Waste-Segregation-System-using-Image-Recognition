@@ -1,0 +1,6 @@
+medical
+miscellaneous
+non-recyclable
+organic
+plastic
+recyclable

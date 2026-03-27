@@ -1,0 +1,5 @@
+package com.example.trash_segregation_app
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
